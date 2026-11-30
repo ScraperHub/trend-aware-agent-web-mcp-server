@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "crawlbase": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@crawlbase/mcp"],
+      "env": {
+        "CRAWLBASE_TOKEN": "YOUR_CRAWLBASE_TOKEN",
+        "CRAWLBASE_JS_TOKEN": "YOUR_CRAWLBASE_JS_TOKEN"
+      }
+    }
+  }
+}

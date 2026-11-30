@@ -1,0 +1,28 @@
+{
+  "name": "trend-aware-agent-web-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Typed Crawlbase Web MCP client, router, verifier, storage slicer, and Crawling API escalation for Google Trends",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "test:unit": "npm run build && node --test dist/tests/unit/*.test.js",
+    "test:live": "npm run build && node --test --test-concurrency=1 dist/tests/live/*.test.js",
+    "test": "npm run typecheck && npm run lint && npm run test:unit && npm run test:live",
+    "trends": "npm run build && node dist/src/cli.js",
+    "probe:explore": "npm run build && node dist/tests/live/explore-markdown-probe.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.21.0",
+    "@types/node": "^22.13.5",
+    "eslint": "^9.21.0",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.24.1"
+  }
+}

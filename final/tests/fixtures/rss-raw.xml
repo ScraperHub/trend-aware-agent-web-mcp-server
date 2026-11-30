@@ -1,0 +1,305 @@
+Successfully crawled https://trends.google.com/trending/rss?geo=US
+
+HTML Content:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ht="https://trends.google.com/trending/rss" version="2.0">
+	<channel>
+		<title>Daily Search Trends</title>
+		<description>Recent searches</description>
+		<link>https://trends.google.com/trending/rss?geo=US</link>
+		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
+		<item>
+			<title>bijan robinson</title>
+			<ht:approx_traffic>2000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROe4Gsn3-kjL9tw2fOo_cvgEwG1AvWVr8wRAEWaIG-Y8F7US6JZTyc4WAF028</ht:picture>
+			<ht:picture_source>Heavy.com</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Falcons’ Bijan Robinson Decision Revealed for ‘My Cause, My Cleats’</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://heavy.com/sports/nfl/atlanta-falcons/falcons-bijan-robinson-decision-revealed-my-cause-my-cleats/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROe4Gsn3-kjL9tw2fOo_cvgEwG1AvWVr8wRAEWaIG-Y8F7US6JZTyc4WAF028</ht:news_item_picture>
+				<ht:news_item_source>Heavy.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>How to Watch, Listen to &amp; Stream Vikings Against Falcons in 2026 Week 12 Game</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.vikings.com/news/how-to-watch-listen-to-stream-falcons-week-12</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd3sRPU_fZTUl8lfp3Zid6sB6iIrF-lRGBWTLCPzongphwh_NPL-aKqGChTsU</ht:news_item_picture>
+				<ht:news_item_source>Vikings.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Kirk Cousins TD to T.J. Hockenson gives Vikings 14-0 lead</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/nfl/articles/kirk-cousins-td-t-j-182759431.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYA4MpF1VlWFIjAydDtOP1kPzeeNhnxbMnneDo9bvuVkHbF1dzu8NFCzDKXfA</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>giants score</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpMyM0h3prgv_SCBcMmEcZhEZmoVSqfWhAQhdASWajZkPGnrKwx0DhReYl96Q</ht:picture>
+			<ht:picture_source>NFL.com</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Contenders or pretenders? Judging the division-leading Bengals, Giants, Jaguars and Panthers</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nfl.com/news/contenders-or-pretenders-judging-the-division-leading-bengals-giants-jaguars-and-panthers</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpMyM0h3prgv_SCBcMmEcZhEZmoVSqfWhAQhdASWajZkPGnrKwx0DhReYl96Q</ht:news_item_picture>
+				<ht:news_item_source>NFL.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Ranking NFL division races from first to worst: NFC North, NFC South entertaining for very different reasons</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cbssports.com/nfl/news/ranking-nfl-division-races-first-worst-nfc-north-nfc-south-entertaining/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-AjgzgeBj4eZfRr9e8XJlYdemleRH8WcqoSuhpbWsrhC-Amt0cKgROg3xfII</ht:news_item_picture>
+				<ht:news_item_source>CBS Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>COLUMN: Jake&apos;s takes: Looking at pretenders, contenders with fringe playoff teams</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.tahlequahdailypress.com/sports/column-jakes-takes-looking-at-pretenders-contenders-with-fringe-playoff-teams/article_e8fb031e-e7ee-4c7c-a002-0ddbd9c5d3c3.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPPjMIKRW-vRasKacgJKt3_qlso4OjluRbiE3IupbRmqir_YfguEX0AFEliMA</ht:news_item_picture>
+				<ht:news_item_source>Tahlequah Daily Press</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>iowa state vs usc</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeKML0UOgK64sG1q1HLqdRzv54SXu3rKwVTS5DdfcqrlOto2b1EUalReLeZiY</ht:picture>
+			<ht:picture_source>The Des Moines Register</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>How to watch Iowa State women&apos;s basketball vs. USC on Sunday</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-womens/2026/11/29/how-to-watch-iowa-state-womens-basketball-vs-usc-today/92944624007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeKML0UOgK64sG1q1HLqdRzv54SXu3rKwVTS5DdfcqrlOto2b1EUalReLeZiY</ht:news_item_picture>
+				<ht:news_item_source>The Des Moines Register</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>PRIMER: Iowa State vs. No. 4 USC</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://cyclones.com/news/2026/11/28/womens-basketball-primer-iowa-state-vs-no-4-usc</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk-x9VRCmMnX5UWzazvhjj4WoY1eWo4JQwFHkvF7oXrVngR-FB0eI7o_A0SXA</ht:news_item_picture>
+				<ht:news_item_source>Iowa State Athletics</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Iowa State vs. USC TV &amp; Stream – Nov. 29</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sportssd.iheart.com/content/2026-11-29-iowa-state-vs-usc-tv-stream-nov-29/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWntVoduocsfdbIw5_j8NCCcbDY2IJ4Y7a41n3r4HsrMBkIUci-UsVESITfqA</ht:news_item_picture>
+				<ht:news_item_source>San Diego Sports 760</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>kellen moore</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcYgUjj9JNONLhbrlSzJ_bAdRz83DP4H9zTHYuFMcR-DM9gzn9KGpWD7WWynM</ht:picture>
+			<ht:picture_source>NewOrleans.Football</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>How many more Sundays like this do the Saints need to see?</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://neworleans.football/article/how-many-more-sundays-like-this-do-the-saints-need-to-see</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcYgUjj9JNONLhbrlSzJ_bAdRz83DP4H9zTHYuFMcR-DM9gzn9KGpWD7WWynM</ht:news_item_picture>
+				<ht:news_item_source>NewOrleans.Football</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Saints finally snapped their takeaway drought. They’ll need to keep it up to turn things around.</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nola.com/sports/saints/new-orleans-saints-interceptions-fumbles-save-2026-season/article_0b644521-4eba-4157-a6f7-14637fa3edcf.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQds5hYvZ_CqPrb1szO8Qn8zOHRz0hiiOTFVfUJmX1_5d0xsOOhvlDRMg-kPGM</ht:news_item_picture>
+				<ht:news_item_source>NOLA.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Kellen Moore on WWL: Saints can&apos;t keep digging early holes and expect to win</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.audacy.com/wwl/local-sports/saints/kellen-moore-wwl-bears</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3L7RiPv0I26j0xFn0FUymIHtdk_KUSyd78Gw4orZqr0cOZySVQHAxcN1gF9w</ht:news_item_picture>
+				<ht:news_item_source>Audacy</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>will anderson</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJWrH9-hXh2vmEpOOyu40ofPA0W3CBM6P8y6IDCRUjaa9ZCxKY6vXxDm_rcg0</ht:picture>
+			<ht:picture_source>Yahoo Sports</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Will Anderson Jr. poses major test for Ravens’ depleted offensive line</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/nfl/articles/anderson-jr-poses-major-test-193533666.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJWrH9-hXh2vmEpOOyu40ofPA0W3CBM6P8y6IDCRUjaa9ZCxKY6vXxDm_rcg0</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Ravens&apos; offensive line faces an impossible Will Anderson Jr. challenge in Week 12</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://ebonybird.com/baltimore-ravens-offensive-line-faces-an-impossible-will-anderson-jr-challenge-in-week-12</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjnG5OI8-AXFonNJ1ByNWuoGHpSJnBNAqxBETBmjIyNbtjsNWi3IT3v019Yts</ht:news_item_picture>
+				<ht:news_item_source>Ebony Bird</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Will Anderson Jr. poses major test for Ravens’ depleted offensive line</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/11/28/ravens-texans-will-anderson-jr-pass-rush-vega-ioane/92983099007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5CCCJAOFj4qN1LRbHLO_tyR1Px6cSsZSzR5QcWs_ymDHwYnwclHDsqrnGH4w</ht:news_item_picture>
+				<ht:news_item_source>Ravens Wire</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>chris rodriguez jr.</title>
+			<ht:approx_traffic>2000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 10:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSetF3qdqf41tIyO6ZneSgq0tLTqSma3LB_8kDtq41leUt-9SnHxnLn_oAmyFs</ht:picture>
+			<ht:picture_source>Yahoo Sports</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Ollie Gordon II Start or Sit Week 12: Fantasy Outlook vs. Jets</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/fantasy/articles/ollie-gordon-ii-start-sit-122500474.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSetF3qdqf41tIyO6ZneSgq0tLTqSma3LB_8kDtq41leUt-9SnHxnLn_oAmyFs</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Fantasy Football Week 12 Start ‘Em, Sit ‘Em: Chris Rodriguez Jr. vs. Ollie Gordon II</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-12-start-em-sit-em-chris-rodriguez-jr-vs-ollie-gordon-ii</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-fjQ3_Wckl5HRcB9Yn4t7gj_iLhf0Iwdyfkn5Zx0QVEblwCbEmdcoP1MDIe4</ht:news_item_picture>
+				<ht:news_item_source>Sports Illustrated</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Ollie Gordon or Josh Cameron</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.fantasysp.com/start/nfl/879802/ollie-gordon-or-josh-cameron</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRiXjCcOHlEjPr9pMVYimnAXGDF5E7-9b7zS0-nLFlQd5MIlwwmxSP5sYzjJ0</ht:news_item_picture>
+				<ht:news_item_source>FantasySP</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>ameer abdullah</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 10:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOGvEql4IhNQ-XLLKPC5CTPPib03x3P8iOyd5Rm4V4b-Xuosf7vt2ovT9t4Y8</ht:picture>
+			<ht:picture_source>cwibc.co.id</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Jaguars Promote Chris Rodriguez After Tuten Injury</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://cwibc.co.id/en/jaguars-chris-rodriguez-tuten-injury</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOGvEql4IhNQ-XLLKPC5CTPPib03x3P8iOyd5Rm4V4b-Xuosf7vt2ovT9t4Y8</ht:news_item_picture>
+				<ht:news_item_source>cwibc.co.id</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Chris Rodriguez Jr. Set for RB1 duties vs. Tennessee</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.thefantasyfootballers.com/news/650150/chris-rodriguez-jr-set-for-rb1-duties-vs-tennessee/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPR2ZZOOi3bZgYOkaa5CGsc_3zMetMOrW7Vk-emY9GOu6MV7a68N5U8SSo3BQ</ht:news_item_picture>
+				<ht:news_item_source>Fantasy Footballers Podcast</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Chris Rodriguez or Garrett Wilson</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.fantasysp.com/start/nfl/879703/chris-rodriguez-or-garrett-wilson</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiC7Ozi-HoPUicfjH5FoaUnIa84OJl7wFUuis9Nh7RVJ58R0zLXIUiLGL18jM</ht:news_item_picture>
+				<ht:news_item_source>FantasySP</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>cam skattebo</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 10:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs6o02QFmredx4Eh_584u5wMWcHIwBk1I0fEVYegRpUmaf3xNOHekcdSWcatI</ht:picture>
+			<ht:picture_source>ESPN</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Cam Skattebo remains Giants&apos; &apos;best back&apos;</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.espn.com/nfl/story/_/id/50612320/cam-skattebo-remains-giants-best-running-back</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs6o02QFmredx4Eh_584u5wMWcHIwBk1I0fEVYegRpUmaf3xNOHekcdSWcatI</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Fumble-prone Giants star strikes defiant tone: ‘I’ll be here for a long time’</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nj.com/giants/2026/11/fumble-prone-giants-star-strikes-defiant-tone-ill-be-here-for-a-long-time.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh8VE-wIJG0IqU6q0HIh8QcjvVynyrR0j7bB4dMnNzLinnVQhuoCUppnAgmKY</ht:news_item_picture>
+				<ht:news_item_source>NJ.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Giants could learn what they were missing from Jonathan Taylor himself</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://gmenhq.com/new-york-giants-could-learn-what-they-were-missing-from-jonathan-taylor-himself</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3vLMpEbztLRvEf8AL3sR9vK7q4KrtQKVEE1No5GR1ahBZbT3KfxBSFHF6Tes</ht:news_item_picture>
+				<ht:news_item_source>GMEN HQ</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>travis etienne</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 10:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwjNE5TEt9ymB0LWKBIBtXQnr1vwXqMld6iWs4zyVXdneUBc8IEHFvqlu3wT8</ht:picture>
+			<ht:picture_source>NFL.com</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Can&apos;t-Miss Play: Travis Etienne Jr. off to the races for 46-yard sideline sprint in Chicago</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nfl.com/videos/can-t-miss-play-travis-etienne-jr-off-to-the-races-for-46-yard-sideline-sprint-in-chicago</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwjNE5TEt9ymB0LWKBIBtXQnr1vwXqMld6iWs4zyVXdneUBc8IEHFvqlu3wT8</ht:news_item_picture>
+				<ht:news_item_source>NFL.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Game Notes: Chicago Bears vs. New Orleans Saints | 2026 NFL Week 11</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.neworleanssaints.com/news/chicago-bears-vs-new-orleans-saints-2026-nfl-week-11-game-notes</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRWIYxxFelHgm-nHoHKzo2s5jlrtgi6o4RTJF6uqfOVfbn1x0LShy6oF3ybIk</ht:news_item_picture>
+				<ht:news_item_source>New Orleans Saints</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Travis Etienne Jr. Week 12 Outlook for Fantasy Football (2026)</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.rotoballer.com/player-news/travis-etienne-jr-still-searching-for-first-touchdown-in-black-and-gold/2006789</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP4a3RV3S9fTdpEpoescQqqRbBvs-LAeHZb2fsygIaNo25wSfvAhrrwa9R2bI</ht:news_item_picture>
+				<ht:news_item_source>RotoBaller</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>jam miller</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 10:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS34LTh5Ksa6DFZxq5xdCqYZ_uPLWfFvJVVU7HvLvdGo0xRQnj6I_qAogiKhHg</ht:picture>
+			<ht:picture_source>CBS Sports</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Falcons&apos; Jam Miller: Elevated Saturday</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cbssports.com/fantasy/football/news/falcons-jam-miller-elevated-saturday/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS34LTh5Ksa6DFZxq5xdCqYZ_uPLWfFvJVVU7HvLvdGo0xRQnj6I_qAogiKhHg</ht:news_item_picture>
+				<ht:news_item_source>CBS Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Who is Jam Miller? Why Falcons’ RB Has Nickname, Getting Playing Time</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://heavy.com/sports/nfl/atlanta-falcons/who-jam-miller-why-falcons-rb-nickname-playing-time/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfOkdBhqStPHtViw3LCP3WZyUD_kULfTXUF-mARk4ONrv03Bk0sbvfuXO_yxQ</ht:news_item_picture>
+				<ht:news_item_source>Heavy.com</ht:news_item_source>
+			</ht:news_item>
+		</item>
+	</channel>
+</rss>

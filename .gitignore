@@ -1,0 +1,24 @@
+# Environment and secrets
+.env
+**/.env
+*.env
+!.env.example
+!**/.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build artifacts and outputs
+dist/
+**/dist/
+outputs/
+**/outputs/
+tmp/
+**/tmp/
+
+# Logs and caches
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

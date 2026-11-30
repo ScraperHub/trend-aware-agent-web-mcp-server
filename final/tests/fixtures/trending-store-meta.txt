@@ -1,0 +1,7 @@
+Stored https://trends.google.com/trending?geo=US in Crawlbase Cloud Storage
+Token: js
+original_status: 200
+pc_status: 200
+storage_url: https://api.crawlbase.com/storage?token=[REDACTED]&rid=cbd166d883bcbd87821658b7
+
+Note: no RID returned by Crawlbase. Use storage_list to find the latest entry.

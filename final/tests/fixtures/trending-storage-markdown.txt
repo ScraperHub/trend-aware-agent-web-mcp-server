@@ -1,0 +1,1915 @@
+# Trending Now - Google Trends
+
+_RID: cbd166d883bcbd87821658b7 • stored_at: 2026-11-29T18:46:25+00:00_
+
+**Summary:** Trending Now - Google Trends
+
+location\_onUnited States
+
+Trend location
+
+search
+
+   my\_locationIranMy location
+
+      Albania
+       Algeria
+       Angola
+       Argentina
+        
+       Armenia
+   ...
+
+# Trending Now - Google Trends
+
+*location\_on*United States
+
+## Trend location
+
+*search*
+
+*   *my\_location*IranMy location
+
+*   *   Albania
+    *   Algeria
+    *   Angola
+    *   Argentina
+        
+    *   Armenia
+    *   Australia
+        
+    *   Austria
+        
+    *   Azerbaijan
+    *   Bahrain
+    *   Bangladesh
+    *   Belarus
+    *   Belgium
+        
+    *   Benin
+    *   Bolivia
+    *   Bosnia & Herzegovina
+    *   Brazil
+        
+    *   Bulgaria
+    *   Burkina Faso
+    *   Cambodia
+    *   Cameroon
+    *   Canada
+        
+    *   Chile
+        
+    *   Colombia
+        
+    *   Congo - Kinshasa
+    *   Costa Rica
+    *   CÃ´te dâIvoire
+    *   Croatia
+    *   Cuba
+    *   Cyprus
+    *   Czechia
+    *   Denmark
+        
+    *   Dominican Republic
+    *   Ecuador
+        
+    *   Egypt
+        
+    *   El Salvador
+    *   Estonia
+    *   Ethiopia
+    *   Finland
+    *   France
+        
+    *   Georgia
+    *   Germany
+        
+    *   Ghana
+    *   Greece
+    *   Guatemala
+    *   Haiti
+    *   Honduras
+    *   Hong Kong
+    *   Hungary
+    *   India
+        
+    *   Indonesia
+        
+    *   Iran
+    *   Iraq
+    *   Ireland
+    *   Israel
+        
+    *   Italy
+        
+    *   Jamaica
+    *   Japan
+        
+    *   Jordan
+    *   Kazakhstan
+    *   Kenya
+    *   Kuwait
+    *   Kyrgyzstan
+    *   Latvia
+    *   Lebanon
+    *   Libya
+    *   Lithuania
+    *   Malaysia
+        
+    *   Mali
+    *   Mexico
+        
+    *   Moldova
+    *   Morocco
+    *   Mozambique
+    *   Myanmar (Burma)
+    *   Nepal
+    *   Netherlands
+        
+    *   New Zealand
+        
+    *   Nicaragua
+    *   Nigeria
+        
+    *   North Macedonia
+    *   Norway
+    *   Oman
+    *   Pakistan
+        
+    *   Palestine
+    *   Panama
+    *   Paraguay
+    *   Peru
+        
+    *   Philippines
+        
+    *   Poland
+        
+    *   Portugal
+        
+    *   Puerto Rico
+    *   Qatar
+    *   Romania
+    *   Russia
+        
+    *   Saudi Arabia
+        
+    *   Senegal
+    *   Serbia
+    *   Singapore
+    *   Slovakia
+    *   Slovenia
+    *   South Africa
+        
+    *   South Korea
+        
+    *   Spain
+        
+    *   Sri Lanka
+    *   Sweden
+        
+    *   Switzerland
+        
+    *   Syria
+    *   Taiwan
+        
+    *   Tanzania
+    *   Thailand
+    *   Trinidad & Tobago
+    *   Tunisia
+    *   TÃ¼rkiye
+        
+    *   Turkmenistan
+    *   Uganda
+    *   Ukraine
+        
+    *   United Arab Emirates
+        
+    *   United Kingdom
+        
+    *   *check*United States
+        
+    *   Uruguay
+        
+    *   Uzbekistan
+    *   Venezuela
+    *   Vietnam
+        
+    *   Yemen
+    *   Zambia
+    *   Zimbabwe
+
+*calendar\_month*Past 24 hours
+
+*   *   ## Started trending
+        
+    *   Past 24 hours
+    *   Past 48 hours
+    *   Past 7 days
+
+*category*All categories
+
+*   *   ## Category
+        
+    
+    *   Autos and Vehicles\-
+    *   Beauty and Fashion\-
+    *   Business and Finance\-
+    *   Climate\-
+    *   Entertainment\-
+    *   Food and Drink\-
+    *   Games\-
+    *   Health\-
+    *   Hobbies and Leisure\-
+    *   Jobs and Education\-
+    *   Law and Government\-
+    *   Other\-
+    *   Pets and Animals\-
+    *   Politics\-
+    *   Science\-
+    *   Shopping\-
+    *   Sports\-
+    *   Technology\-
+    *   Travel and Transportation\-
+
+*grid\_3x3*All trends
+
+*   *   ## Trend status
+        
+    
+    Show active trends only
+    
+
+*sort*By relevance
+
+*   *   ## Sort by
+        
+    *   Search volume
+    *   Recency
+    *   RelevanceSignificant and recent trends
+
+*filter\_alt*
+
+United States Â· Past 24 hours
+
+*arrow\_back\_ios\_new*
+
+*arrow\_forward\_ios*
+
+*ios\_share*Export
+
+*   *drive\_spreadsheet*Export to Google Sheets
+*   *csv*Download CSV
+*   *content\_copy*Copy to clipboard
+*   *rss\_feed*RSS feed
+
+Sorted by relevance, descending
+
+*checklist**checklist*
+
+Select trends
+
+*search*
+
+Search trends
+
+Trends
+
+Sort by title
+
+Trends
+
+Â·11/29/26, 10:16â¯PM
+
+*search*
+
+*cancel*
+
+Exit search mode
+
+Search volume
+
+Sort by search volume
+
+Started
+
+Sort by recency
+
+*info*
+
+## Trend status
+
+*trending\_up***Active:** These search queries are still being searched more than usual.
+
+*timelapse***Lasted:** These queries were searched more than usual sometime in the selected timeframe and are now back to their typical search volume.
+
+**Tip:** Click on the trend time to toggle between elapsed time and start time. All times are displayed in your local time zone.
+
+Trend breakdown
+
+*info*
+
+## Trend breakdown
+
+A trend may consist of multiple queries that are variants of the same search or considered to be related. Trend breakdown details these queries.
+
+Past 24 hours
+
+![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd3sRPU_fZTUl8lfp3Zid6sB6iIrF-lRGBWTLCPzongphwh_NPL-aKqGChTsU)
+
+Vikings.com
+
+falcons vs vikings
+
+*location\_on*High interest in Minnesota
+
+100K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+3h ago
+
+100K+
+
+*arrow\_upward*
+
+1,000%
+
+3 hours ago
+
+*trending\_up*
+
+Active
+
+vikings vs falcons
+
+vikings vs falcons
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 12 more
+
+![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWucsdFzOmY2Wn4ecTdnIZ3OZFzpSjY3bYZx_keDTKGy2NmDJgChsBY2GXrhU)
+
+The New York Times
+
+mike love
+
+200K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+14h ago
+
+200K+
+
+*arrow\_upward*
+
+1,000%
+
+14 hours ago
+
+*trending\_up*
+
+Active
+
+beach boys
+
+beach boys
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+mike love beach boys
+
+mike love beach boys
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+mike love cause of death
+
+mike love cause of death
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 16 more
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQduZnSCwPA3qgBKbJ6I7BXbXxSsXpRg_CluPY4kAmodWUXwiRnMRqBSPclyHM)
+
+The Guardian
+
+arsenal vs man city
+
+200K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+12h ago
+
+200K+
+
+*arrow\_upward*
+
+1,000%
+
+12 hours ago
+
+*trending\_up*
+
+Active
+
+arsenal - manchester city
+
+arsenal - manchester city
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+arsenal
+
+arsenal
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 27 more
+
+![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvGoYdNgnev3VWAs1zqQYdJoiFNRzRSXy8w93R_3oe8bjBzI057my6gjj9ChQ)
+
+IndyStar
+
+giants vs colts
+
+*location\_on*High interest in Indiana
+
+100K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+4h ago
+
+100K+
+
+*arrow\_upward*
+
+1,000%
+
+4 hours ago
+
+*trending\_up*
+
+Active
+
+giants
+
+giants
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+giants game
+
+giants game
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+ny giants
+
+ny giants
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 12 more
+
+![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM0CM5UgJfmrKTjhOdkQZvyEOh9NqUp-iIgc64LMcYogly6-VNMcW5BXMKbmk)
+
+Baltimore Ravens
+
+ravens vs texans
+
+*location\_on*High interest in Maryland
+
+100K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+4h ago
+
+100K+
+
+*arrow\_upward*
+
+1,000%
+
+4 hours ago
+
+*trending\_up*
+
+Active
+
+texans vs ravens
+
+texans vs ravens
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 7 more
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFR4pNNqFGXD8liPBbB-y47htM24hSUIoPstMGMgRSFd2IyOWkpu2akkSBBh4)
+
+ESPN Deportes
+
+deportivo vs barcelona
+
+200K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+4h ago
+
+200K+
+
+*arrow\_upward*
+
+1,000%
+
+4 hours ago
+
+*trending\_up*
+
+Active
+
+deportivo - barcelona
+
+deportivo - barcelona
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 10 more
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjosuvPM17yS-l_sDkAw2_Sm4ba3J849MycnOz5u4iUfofbThe4hWqBgKuDXE)
+
+Cincinnati Bengals
+
+saints vs bengals
+
+*location\_on*High interest in Louisiana
+
+100K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+3h ago
+
+100K+
+
+*arrow\_upward*
+
+1,000%
+
+3 hours ago
+
+*trending\_up*
+
+Active
+
+bengals vs saints
+
+bengals vs saints
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+weather in cincinnati
+
+weather in cincinnati
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 9 more
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOti4wnnUdjIfUOqGKQ_NUmitDF8Qykw02X29TonQKJmdQwA10h-8Q4c23pho)
+
+Miami Dolphins
+
+jets vs dolphins
+
+*location\_on*High interest in Florida
+
+50K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+3h ago
+
+50K+
+
+*arrow\_upward*
+
+1,000%
+
+3 hours ago
+
+*trending\_up*
+
+Active
+
+jets vs dolphins where to watch
+
+jets vs dolphins where to watch
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+dolphins vs jets
+
+dolphins vs jets
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 1 more
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIpwiN3DvRxznBHzktuyivCsJcYlhx-BJr4py0NpZr9tWc7qiMvYjzT6ot3Bs)
+
+NBC Sports
+
+titans vs jaguars
+
+50K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+1h ago
+
+50K+
+
+*arrow\_upward*
+
+1,000%
+
+1 hour ago
+
+*trending\_up*
+
+Active
+
+jaguars game
+
+jaguars game
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 1 more
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB1tYJB9KvGENqyOa8IEzf5Ri9G2uvzR6Jb--7_g_y6BfzpE5y9wDFFuB0MZQ)
+
+ESPN
+
+washington vs oregon
+
+*location\_on*High interest in Oregon
+
+500K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+21h ago
+
+500K+
+
+*arrow\_upward*
+
+1,000%
+
+21 hours ago
+
+*trending\_up*
+
+Active
+
+oregon vs washington
+
+oregon vs washington
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+oregon football
+
+oregon football
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 61 more
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjZ6gsyLgZ-7tfXkkG7bn72rABXhN4c3PKJiPSsdpgWvi2YsYfda7ub8u3Qgk)
+
+ESPN
+
+kalen deboer
+
+*location\_on*High interest in Alabama
+
+500K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+18h ago
+
+500K+
+
+*arrow\_upward*
+
+600%
+
+18 hours ago
+
+*trending\_up*
+
+Active
+
+auburn
+
+auburn
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+alex golesh
+
+alex golesh
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+alabama football
+
+alabama football
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 112 more
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwUw10aseE7MgjiaXXkuH12GrvU6jwsoSl7a4-2fHm0tHXv-8t22rGzpb3axQ)
+
+ESPN
+
+76ers vs rockets
+
+100K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+18h ago
+
+100K+
+
+*arrow\_upward*
+
+1,000%
+
+18 hours ago
+
+*trending\_up*
+
+Active
+
+rockets vs 76ers
+
+rockets vs 76ers
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+is lebron playing tonight
+
+is lebron playing tonight
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 7 more
+
+![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUYsMIz7qoron3fhlKM3e4E7HauuJ4fH4jIL4KxirZIpwonwWwGOYM99zsEbg)
+
+VICE
+
+is fortnite ending
+
+20K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+18h ago
+
+20K+
+
+*arrow\_upward*
+
+800%
+
+18 hours ago
+
+*trending\_up*
+
+Active
+
+treasure hours fortnite
+
+treasure hours fortnite
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 7 more
+
+![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcINfWTPpxmuJ8q2tNSRxEYasmpsuBiHrHdZD4rlVjyKbyF8b7ul9W28OtvFM)
+
+The New Stack
+
+andrej karpathy
+
+20K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+23h ago
+
+20K+
+
+*arrow\_upward*
+
+700%
+
+23 hours ago
+
+*trending\_up*
+
+Active
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2rt6VSxGJHiQm-rOHa9pvKEenc0qNL6oRMTvf9F4xGoscyFCD-vxTwG-1LvU)
+
+BBC
+
+everton vs liverpool
+
+50K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+7h ago
+
+50K+
+
+*arrow\_upward*
+
+1,000%
+
+7 hours ago
+
+*trending\_up*
+
+Active
+
+everton - liverpool
+
+everton - liverpool
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+liverpool
+
+liverpool
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 12 more
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyeMXuvJccTrW-365Sb7Uo27Li2oQQJvySFZAG6WYNaMLgd9TjOuG2CCbGt7o)
+
+ESPN
+
+bowl predictions 2026
+
+100K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+7h ago
+
+100K+
+
+*arrow\_upward*
+
+1,000%
+
+7 hours ago
+
+*trending\_up*
+
+Active
+
+bowl projections
+
+bowl projections
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+cfp bracket
+
+cfp bracket
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+cfb playoff bracket
+
+cfb playoff bracket
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 38 more
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS19hec913oEinoUDNZg7nm30D9TUWHrscgG8_h5dWepH9Z-NS1BICJvjdd4IM)
+
+LAist
+
+delta
+
+100K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+3h ago
+
+100K+
+
+*arrow\_upward*
+
+300%
+
+3 hours ago
+
+*trending\_up*
+
+Active
+
+fault
+
+fault
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+california news
+
+california news
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 46 more
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCONZrXkTmFqGYE3hf_kNftMbzOnyWm02mnHpg79AnGVN91sZm4rK90Q9uxmk)
+
+CBS Sports
+
+alabama college football standings
+
+*location\_on*High interest in Alabama
+
+20K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+14h ago
+
+20K+
+
+*arrow\_upward*
+
+1,000%
+
+14 hours ago
+
+*trending\_up*
+
+Active
+
+washington standings college football
+
+washington standings college football
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW9rLoq0NMnoLMq80JpuNgKZ2I6bSjEAUpp4o-9MsxQx9t2qLOEwArGtyxi4c)
+
+WWE
+
+rey mysterio
+
+20K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+18h ago
+
+20K+
+
+*arrow\_upward*
+
+700%
+
+18 hours ago
+
+*trending\_up*
+
+Active
+
+rey mysterio announcement
+
+rey mysterio announcement
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLEf6V6nTeREHXm9Z3XzXJjPswPlrfwc6T2VcnaDOf8qeOwAx19jvxMxcwUyw)
+
+BBC
+
+deportivo de la coruna vs fc barcelona standings
+
+50K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+1h ago
+
+50K+
+
+*arrow\_upward*
+
+1,000%
+
+1 hour ago
+
+*trending\_up*
+
+Active
+
+raphinha
+
+raphinha
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+barcelona vs
+
+barcelona vs
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+barca vs
+
+barca vs
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 8 more
+
+![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_FWKGV9diMp3-umFvQOOef2yf2EwA3N9eY8aofaHoNCAHJcbBgUjU3dODXK8)
+
+The Guardian
+
+gta 6 older gamers perspective
+
+20K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+7h ago
+
+20K+
+
+*arrow\_upward*
+
+1,000%
+
+7 hours ago
+
+*trending\_up*
+
+Active
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScu_RkVtdjThsP_URO9NlQHRmyCAdgMdOtFEi9fBCma3yePqBbgCRjKRJt2qg)
+
+The New York Times
+
+seahawks vs 49ers
+
+*location\_on*High interest in Washington
+
+10K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+17h ago
+
+10K+
+
+*arrow\_upward*
+
+200%
+
+17 hours ago
+
+*trending\_up*
+
+Active
+
+49ers vs seahawks
+
+49ers vs seahawks
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+49ers news
+
+49ers news
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 1 more
+
+![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2fL0GgFO9unCsTGiOSrWnIa9ZqxT9QuLCra4L11Vnwf1A5G_8k35gRRtuWxw)
+
+MARCA
+
+celta de vigo - villarreal
+
+5K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+2h ago
+
+5K+
+
+*arrow\_upward*
+
+900%
+
+2 hours ago
+
+*trending\_up*
+
+Active
+
+celta vs villarreal
+
+celta vs villarreal
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhx3yxQ6uBHtRLqnbtJS-9I_v0Z6lQ1X2-QPnf0ZySZPnp2rp5I2kzmsqK_Ek)
+
+Yahoo
+
+black friday cyber monday deals
+
+10K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+2h ago
+
+10K+
+
+*arrow\_upward*
+
+800%
+
+2 hours ago
+
+*trending\_up*
+
+Active
+
+best cyber monday deals
+
+best cyber monday deals
+
+Search term
+
+*query\_stats*Explore
+
+![](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_16px.svg)Search it
+
+\+ 2 more
+
+![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA)
+
+BBC
+
+roma vs monza
+
+5K+ searches
+
+Â·
+
+*trending\_up*
+
+Active
+
+Â·
+
+2h ago
+
+5K+
+
+*arrow\_upward*
+
+1,000%
+
+2 hours ago
+
+*trending\_up*
+
+Active
+
+Rows per page
+
+25
+
+*   15
+*   25
+*   50
+
+1â25 of 550
+
+Go to first page
+
+Go to previous page
+
+Go to next page
+
+Go to last page
+
+*search**close*
+
+*update*Updated Nov 29, 10:16â¯PM
+
+*   ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd3sRPU_fZTUl8lfp3Zid6sB6iIrF-lRGBWTLCPzongphwh_NPL-aKqGChTsU)
+    
+    Vikings.com
+    
+    *trending\_up*
+    
+    Active
+    
+    falcons vs vikings
+    
+    100K+ searches
+    
+    Â·
+    
+    *location\_on*High interest in Minnesota
+    
+*   ![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWucsdFzOmY2Wn4ecTdnIZ3OZFzpSjY3bYZx_keDTKGy2NmDJgChsBY2GXrhU)
+    
+    The New York Times
+    
+    *trending\_up*
+    
+    Active
+    
+    mike love
+    
+    200K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQduZnSCwPA3qgBKbJ6I7BXbXxSsXpRg_CluPY4kAmodWUXwiRnMRqBSPclyHM)
+    
+    The Guardian
+    
+    *trending\_up*
+    
+    Active
+    
+    arsenal vs man city
+    
+    200K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvGoYdNgnev3VWAs1zqQYdJoiFNRzRSXy8w93R_3oe8bjBzI057my6gjj9ChQ)
+    
+    IndyStar
+    
+    *trending\_up*
+    
+    Active
+    
+    giants vs colts
+    
+    100K+ searches
+    
+    Â·
+    
+    *location\_on*High interest in Indiana
+    
+*   ![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM0CM5UgJfmrKTjhOdkQZvyEOh9NqUp-iIgc64LMcYogly6-VNMcW5BXMKbmk)
+    
+    Baltimore Ravens
+    
+    *trending\_up*
+    
+    Active
+    
+    ravens vs texans
+    
+    100K+ searches
+    
+    Â·
+    
+    *location\_on*High interest in Maryland
+    
+*   ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFR4pNNqFGXD8liPBbB-y47htM24hSUIoPstMGMgRSFd2IyOWkpu2akkSBBh4)
+    
+    ESPN Deportes
+    
+    *trending\_up*
+    
+    Active
+    
+    deportivo vs barcelona
+    
+    200K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjosuvPM17yS-l_sDkAw2_Sm4ba3J849MycnOz5u4iUfofbThe4hWqBgKuDXE)
+    
+    Cincinnati Bengals
+    
+    *trending\_up*
+    
+    Active
+    
+    saints vs bengals
+    
+    100K+ searches
+    
+    Â·
+    
+    *location\_on*High interest in Louisiana
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOti4wnnUdjIfUOqGKQ_NUmitDF8Qykw02X29TonQKJmdQwA10h-8Q4c23pho)
+    
+    Miami Dolphins
+    
+    *trending\_up*
+    
+    Active
+    
+    jets vs dolphins
+    
+    50K+ searches
+    
+    Â·
+    
+    *location\_on*High interest in Florida
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIpwiN3DvRxznBHzktuyivCsJcYlhx-BJr4py0NpZr9tWc7qiMvYjzT6ot3Bs)
+    
+    NBC Sports
+    
+    *trending\_up*
+    
+    Active
+    
+    titans vs jaguars
+    
+    50K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB1tYJB9KvGENqyOa8IEzf5Ri9G2uvzR6Jb--7_g_y6BfzpE5y9wDFFuB0MZQ)
+    
+    ESPN
+    
+    *trending\_up*
+    
+    Active
+    
+    washington vs oregon
+    
+    500K+ searches
+    
+    Â·
+    
+    *location\_on*High interest in Oregon
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjZ6gsyLgZ-7tfXkkG7bn72rABXhN4c3PKJiPSsdpgWvi2YsYfda7ub8u3Qgk)
+    
+    ESPN
+    
+    *trending\_up*
+    
+    Active
+    
+    kalen deboer
+    
+    500K+ searches
+    
+    Â·
+    
+    *location\_on*High interest in Alabama
+    
+*   ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwUw10aseE7MgjiaXXkuH12GrvU6jwsoSl7a4-2fHm0tHXv-8t22rGzpb3axQ)
+    
+    ESPN
+    
+    *trending\_up*
+    
+    Active
+    
+    76ers vs rockets
+    
+    100K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUYsMIz7qoron3fhlKM3e4E7HauuJ4fH4jIL4KxirZIpwonwWwGOYM99zsEbg)
+    
+    VICE
+    
+    *trending\_up*
+    
+    Active
+    
+    is fortnite ending
+    
+    20K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcINfWTPpxmuJ8q2tNSRxEYasmpsuBiHrHdZD4rlVjyKbyF8b7ul9W28OtvFM)
+    
+    The New Stack
+    
+    *trending\_up*
+    
+    Active
+    
+    andrej karpathy
+    
+    20K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2rt6VSxGJHiQm-rOHa9pvKEenc0qNL6oRMTvf9F4xGoscyFCD-vxTwG-1LvU)
+    
+    BBC
+    
+    *trending\_up*
+    
+    Active
+    
+    everton vs liverpool
+    
+    50K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyeMXuvJccTrW-365Sb7Uo27Li2oQQJvySFZAG6WYNaMLgd9TjOuG2CCbGt7o)
+    
+    ESPN
+    
+    *trending\_up*
+    
+    Active
+    
+    bowl predictions 2026
+    
+    100K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS19hec913oEinoUDNZg7nm30D9TUWHrscgG8_h5dWepH9Z-NS1BICJvjdd4IM)
+    
+    LAist
+    
+    *trending\_up*
+    
+    Active
+    
+    delta
+    
+    100K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCONZrXkTmFqGYE3hf_kNftMbzOnyWm02mnHpg79AnGVN91sZm4rK90Q9uxmk)
+    
+    CBS Sports
+    
+    *trending\_up*
+    
+    Active
+    
+    alabama college football standings
+    
+    20K+ searches
+    
+    Â·
+    
+    *location\_on*High interest in Alabama
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW9rLoq0NMnoLMq80JpuNgKZ2I6bSjEAUpp4o-9MsxQx9t2qLOEwArGtyxi4c)
+    
+    WWE
+    
+    *trending\_up*
+    
+    Active
+    
+    rey mysterio
+    
+    20K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLEf6V6nTeREHXm9Z3XzXJjPswPlrfwc6T2VcnaDOf8qeOwAx19jvxMxcwUyw)
+    
+    BBC
+    
+    *trending\_up*
+    
+    Active
+    
+    deportivo de la coruna vs fc barcelona standings
+    
+    50K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_FWKGV9diMp3-umFvQOOef2yf2EwA3N9eY8aofaHoNCAHJcbBgUjU3dODXK8)
+    
+    The Guardian
+    
+    *trending\_up*
+    
+    Active
+    
+    gta 6 older gamers perspective
+    
+    20K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScu_RkVtdjThsP_URO9NlQHRmyCAdgMdOtFEi9fBCma3yePqBbgCRjKRJt2qg)
+    
+    The New York Times
+    
+    *trending\_up*
+    
+    Active
+    
+    seahawks vs 49ers
+    
+    10K+ searches
+    
+    Â·
+    
+    *location\_on*High interest in Washington
+    
+*   ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2fL0GgFO9unCsTGiOSrWnIa9ZqxT9QuLCra4L11Vnwf1A5G_8k35gRRtuWxw)
+    
+    MARCA
+    
+    *trending\_up*
+    
+    Active
+    
+    celta de vigo - villarreal
+    
+    5K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhx3yxQ6uBHtRLqnbtJS-9I_v0Z6lQ1X2-QPnf0ZySZPnp2rp5I2kzmsqK_Ek)
+    
+    Yahoo
+    
+    *trending\_up*
+    
+    Active
+    
+    black friday cyber monday deals
+    
+    10K+ searches
+    
+    Â·
+    
+*   ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA)
+    
+    BBC
+    
+    *trending\_up*
+    
+    Active
+    
+    roma vs monza
+    
+    5K+ searches
+    
+    Â·
+    
+
+Show more
